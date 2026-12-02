@@ -148,7 +148,7 @@ int main()
     srand(time(0));  // Initialize random number generator
 
     int n = 100;  // Number of elements
-    vector<int> original = generateData(n);  // Generate random data
+    vector<int> original = generateData(n);  // generate random data
     vector<int> temp;
 
     clock_t start, end;  // Variables to measure execution time
